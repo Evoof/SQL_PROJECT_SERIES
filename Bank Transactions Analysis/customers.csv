@@ -1,0 +1,301 @@
+customer_id,customer_name,gender,date_of_birth,city,signup_date
+5001,Kola Abdullahi,Male,1985-03-26,Abuja,2018-06-03
+5002,Tolu Balogun,Female,2005-04-24,Abuja,2024-11-03
+5003,Ade Lawal,Male,1998-05-31,Lagos,2024-11-25
+5004,Yusuf Adeyemi,Male,1999-03-11,Enugu,2024-04-13
+5005,Esther Olawale,Female,1963-01-21,Enugu,2022-01-21
+5006,Chiamaka Ibrahim,Female,1993-01-20,Lagos,2024-04-23
+5007,Emeka Okafor,Male,2000-08-26,Lagos,2024-03-02
+5008,Maryam Danjuma,Female,1973-07-22,Lagos,2016-06-01
+5009,Aisha Bello,Female,1977-09-15,Lagos,2025-01-01
+5010,Emeka Nnamdi,Male,2002-09-25,Abuja,2020-05-08
+5011,Gbenga Nwosu,Male,1996-09-29,Lagos,2021-01-22
+5012,Hauwa Danjuma,Female,1994-09-06,Lagos,2017-01-17
+5013,Femi Danjuma,Male,1960-04-02,,2022-03-04
+5014,Joshua Salami,Male,1988-08-02,Abuja,2022-12-25
+5015,Tobi Balogun,Male,1991-03-29,Kano,2019-09-23
+5016,Esther Adebayo,Female,1982-01-18,Lagos,2016-09-25
+5017,Kola Lawal,Male,1974-05-06,Port Harcourt,2023-07-31
+5018,Kola Balogun,Male,1961-04-12,Kano,2021-07-03
+5019,Mercy Musa,Female,1982-01-21,Lagos,2016-10-10
+5020,Nneka Danjuma,Female,1965-02-24,Kano,2016-08-01
+5021,Mercy Adebayo,Female,1963-02-13,Abuja,2017-11-29
+5022,Fatima Okonkwo,Female,1973-02-08,Enugu,2024-05-12
+5023,Zainab Ogunleye,Female,1972-07-10,Enugu,2021-11-22
+5024,Amara Eze,Female,1992-10-23,Ibadan,2020-02-19
+5025,Rita Okoro,Female,2002-10-12,Lagos,2021-12-28
+5026,Ife Okafor,Female,1994-04-21,Port Harcourt,2024-01-10
+5027,Ayo Okoro,Male,1989-04-05,Port Harcourt,2022-07-21
+5028,Bisi Chukwu,Female,1972-06-04,Lagos,2017-01-23
+5029,Ngozi Balogun,Female,1962-04-09,Port Harcourt,2024-10-25
+5030,Tunde Ibrahim,Male,1985-03-28,Lagos,2022-01-15
+5031,Maryam Danjuma,Female,1979-09-14,Port Harcourt,2018-01-13
+5032,Jide Eze,Male,1964-02-22,Port Harcourt,2021-08-29
+5033,Ade Chukwu,Male,2001-08-13,Kano,2020-06-17
+5034,Femi Musa,Male,1982-09-09,Enugu,2022-10-14
+5035,Yetunde Adeyemi,Female,1981-12-14,Abuja,2019-06-21
+5036,Tolu Nnamdi,Female,2003-12-19,Enugu,2017-02-07
+5037,Wale Salami,Male,1989-01-22,Enugu,2019-06-24
+5038,Chiamaka Salami,Female,1977-01-02,Lagos,2025-02-18
+5039,Sade Lawal,Female,1965-11-10,Lagos,2020-09-17
+5040,Tunde Bello,Male,2000-03-12,Abuja,2016-03-22
+5041,Rita Akinola,Female,2006-01-09,Abuja,2020-07-02
+5042,Yusuf Okafor,Male,1964-05-18,Port Harcourt,2016-06-21
+5043,Ayo Okoro,Male,1996-04-18,Ibadan,2021-02-10
+5044,Jide Chukwu,Male,1989-05-19,Abuja,2023-01-31
+5045,Chidi Danjuma,Male,1975-07-04,Abuja,2024-01-16
+5046,Obi Salami,Male,1983-07-10,Lagos,2021-08-04
+5047,Funmi Salami,Female,1994-04-04,Kano,2023-12-23
+5048,Tobi Okonkwo,Male,1978-02-15,Lagos,2020-05-21
+5049,Tunde Nnamdi,Male,1975-09-23,Lagos,2019-05-24
+5050,Yetunde Olawale,Female,1969-09-16,Enugu,2017-11-12
+5051,Sade Okonkwo,Female,1993-05-15,Port Harcourt,2023-08-23
+5052,Ayo Bello,Male,1962-07-25,Lagos,2018-11-07
+5053,Victor Akinola,Male,1977-12-06,Lagos,2023-09-19
+5054,Chiamaka Chukwu,Female,1974-02-05,Enugu,2021-03-27
+5055,Nneka Olawale,Female,1985-03-05,Port Harcourt,2023-06-27
+5056,Esther Ogunleye,Female,1968-11-16,Lagos,2018-05-31
+5057,Ibrahim Lawal,Male,1961-09-14,Lagos,2022-07-03
+5058,Jide Salami,Male,1999-08-02,Ibadan,2018-09-10
+5059,Daniel Nwosu,Male,1968-06-24,Enugu,2018-02-18
+5060,Lola Okafor,Female,1993-03-13,Lagos,2022-05-26
+5061,Tolu Adeyemi,Female,1987-09-09,Lagos,2020-07-08
+5062,Yusuf Okoro,Male,2001-12-17,Kano,2016-03-13
+5063,Tunde Abdullahi,Male,1976-11-22,Lagos,2021-07-30
+5064,Rita Okonkwo,Female,1973-09-12,Lagos,2019-12-17
+5065,Funmi Okafor,Female,1966-05-16,Port Harcourt,2018-02-02
+5066,Victor Eze,Male,1992-04-24,Lagos,2016-08-28
+5067,Chidi Okoro,Male,2004-05-31,Lagos,2024-11-06
+5068,Kemi Adeyemi,Female,1969-05-04,Lagos,2020-01-08
+5069,Nneka Eze,Female,1977-05-12,Ibadan,2021-11-18
+5070,Fatima Okonkwo,Female,1979-08-27,Lagos,2016-06-14
+5071,Esther Nnamdi,Female,1975-08-14,Lagos,2020-02-18
+5072,Rita Balogun,Female,1999-08-10,Ibadan,2019-02-19
+5073,Uche Salami,Male,1970-01-09,Enugu,2020-05-17
+5074,Obi Lawal,Male,1961-01-03,Enugu,2017-12-11
+5075,Esther Okafor,Female,1993-09-29,Port Harcourt,2017-10-23
+5076,Daniel Akinola,Male,1997-01-04,Lagos,2021-10-09
+5077,Peace Lawal,Female,1967-06-06,Lagos,2022-09-21
+5078,Ibrahim Nnamdi,Male,1992-06-30,,2016-04-20
+5079,Grace Okafor,Female,1978-12-01,Ibadan,2018-05-21
+5080,Tolu Adebayo,Female,1971-01-08,Lagos,2023-06-05
+5081,Esther Olawale,Female,2004-05-19,Ibadan,2023-04-19
+5082,Ayo Balogun,Male,1998-08-03,Kano,2018-06-29
+5083,Rita Ogunleye,Female,1963-08-20,Abuja,2021-02-22
+5084,Chidi Okonkwo,Male,1999-07-02,Ibadan,2024-04-04
+5085,Kelechi Musa,Male,1974-03-22,Abuja,2020-05-31
+5086,Ade Okoro,Male,1986-08-11,Port Harcourt,2021-02-18
+5087,Segun Musa,Male,2003-04-26,Port Harcourt,2016-04-20
+5088,Ife Danjuma,Female,1989-12-11,Abuja,2020-05-14
+5089,Esther Bello,Female,1983-01-04,Ibadan,2020-03-15
+5090,Yetunde Olawale,Female,1971-03-17,Enugu,2018-03-25
+5091,Fatima Adebayo,Female,1982-04-24,Port Harcourt,2017-08-21
+5092,Ngozi Salami,Female,1986-07-15,Port Harcourt,2021-10-06
+5093,Musa Danjuma,Male,2004-06-05,Lagos,2023-09-12
+5094,Blessing Akinola,Female,1993-01-11,Lagos,2017-07-31
+5095,Zainab Ogunleye,Female,1997-02-10,Lagos,2024-06-24
+5096,Kelechi Musa,Male,1999-10-23,Abuja,2022-01-10
+5097,Nneka Okafor,Female,1992-10-23,Lagos,2020-07-03
+5098,Blessing Olawale,Female,2006-02-03,Port Harcourt,2020-12-03
+5099,Ade Olawale,Male,1979-11-11,Ibadan,2022-07-16
+5100,Ibrahim Danjuma,Male,1973-11-07,Lagos,2024-12-17
+5101,Hauwa Okonkwo,Female,1986-11-06,Lagos,2016-07-16
+5102,Kemi Eze,Female,1973-08-10,Lagos,2017-10-09
+5103,Yusuf Nnamdi,Male,1970-01-10,Lagos,2023-03-20
+5104,David Chukwu,Male,1970-12-21,Ibadan,2018-04-12
+5105,Daniel Okafor,Male,1967-08-16,Ibadan,2018-06-18
+5106,Yusuf Eze,Male,1998-09-28,Port Harcourt,2025-03-04
+5107,Jide Adebayo,Male,1988-07-16,Ibadan,2023-09-15
+5108,Nneka Adeyemi,Female,2004-09-18,Lagos,2020-07-13
+5109,Kemi Adeyemi,Female,1967-02-27,Ibadan,2018-11-18
+5110,Yetunde Ogunleye,Female,1974-09-17,Lagos,2020-02-28
+5111,Blessing Ogunleye,Female,1994-12-05,Enugu,2019-04-15
+5112,Emeka Adebayo,Male,1968-02-11,Abuja,2025-03-15
+5113,Kelechi Nwosu,Male,1987-12-21,Lagos,2017-04-04
+5114,Mercy Olawale,Female,1980-10-10,Lagos,2024-05-12
+5115,Tolu Ibrahim,Female,2002-06-28,Lagos,2020-01-30
+5116,Chidi Danjuma,Male,1987-04-26,Port Harcourt,2020-11-16
+5117,Ade Abdullahi,Male,2005-02-07,Lagos,2016-05-09
+5118,Uche Balogun,Male,1990-03-22,Lagos,2024-09-03
+5119,David Olawale,Male,1982-04-24,Ibadan,2021-12-04
+5120,Sade Ogunleye,Female,1976-04-16,Ibadan,2021-05-20
+5121,Gbenga Lawal,Male,1973-01-29,Lagos,2024-05-30
+5122,Chidi Musa,Male,1987-04-14,Lagos,2020-04-04
+5123,Kelechi Chukwu,Male,1962-06-29,Port Harcourt,2019-01-22
+5124,Sade Salami,Female,1980-09-06,Ibadan,2016-04-09
+5125,Jide Eze,Male,2004-10-17,Port Harcourt,2023-06-20
+5126,Tobi Abdullahi,Male,1994-02-28,Port Harcourt,2019-04-22
+5127,Wale Chukwu,Male,1964-05-05,Lagos,2016-01-17
+5128,Tobi Olawale,Male,1969-12-15,Ibadan,2016-07-17
+5129,David Okonkwo,Male,1969-12-26,Lagos,2022-07-15
+5130,Blessing Olawale,Female,1986-02-19,Abuja,2020-05-23
+5131,Ayo Lawal,Male,1960-06-30,Ibadan,2024-11-17
+5132,Peace Okonkwo,Female,1983-10-16,Kano,2017-07-07
+5133,Blessing Lawal,Female,1978-05-17,Port Harcourt,2025-03-06
+5134,Ayo Balogun,Male,1960-04-29,Enugu,2016-06-26
+5135,Ibrahim Eze,Male,2005-04-09,Lagos,2025-01-02
+5136,Tobi Okonkwo,Male,1980-10-20,Kano,2019-08-13
+5137,Samuel Eze,Male,1968-09-29,Lagos,2024-03-17
+5138,Nneka Ogunleye,Female,1989-04-10,Lagos,2020-06-10
+5139,Funmi Adeyemi,Female,1981-11-24,Lagos,2018-07-21
+5140,Nneka Eze,Female,1967-07-07,Port Harcourt,2021-03-15
+5141,Chiamaka Balogun,Female,1976-10-06,Ibadan,2020-11-30
+5142,Jide Danjuma,Male,1967-08-08,Kano,2022-03-25
+5143,Kemi Nnamdi,Female,1970-10-26,Port Harcourt,2016-02-06
+5144,Dayo Akinola,Male,1972-09-13,Ibadan,2016-01-08
+5145,Obi Bello,Male,1996-07-21,Abuja,2022-10-18
+5146,Peace Danjuma,Female,1983-10-18,Lagos,2019-05-06
+5147,Dayo Bello,Male,1972-10-04,Lagos,2020-08-10
+5148,Abigail Ogunleye,Female,1991-08-15,Abuja,2024-05-08
+5149,Ibrahim Nnamdi,Male,2005-10-24,Lagos,2016-11-19
+5150,Yusuf Olawale,Male,1990-08-22,Abuja,2021-10-12
+5151,Victor Nnamdi,Male,2002-06-14,,2018-03-09
+5152,Hauwa Salami,Female,2003-05-14,Abuja,2024-06-09
+5153,David Ogunleye,Male,1978-04-07,Port Harcourt,2022-01-24
+5154,Emeka Balogun,Male,1983-10-22,Kano,2021-05-24
+5155,Esther Nnamdi,Female,1984-04-04,Lagos,2018-11-18
+5156,Samuel Ibrahim,Male,1986-04-18,Port Harcourt,2016-09-13
+5157,Daniel Balogun,Male,1961-01-01,Abuja,2022-03-20
+5158,David Abdullahi,Male,1997-08-26,Enugu,2023-07-27
+5159,Bisi Salami,Female,1976-02-29,Abuja,2016-03-03
+5160,Maryam Abdullahi,Female,1977-08-31,Kano,2023-05-14
+5161,Yetunde Chukwu,Female,2004-02-09,Lagos,2024-03-19
+5162,Chidi Lawal,Male,1982-08-06,Abuja,2019-10-28
+5163,Tolu Adeyemi,Female,1983-08-28,Port Harcourt,2018-08-17
+5164,Emeka Okonkwo,Male,1980-04-27,Lagos,2022-07-08
+5165,Gbenga Salami,Male,1967-07-30,Lagos,2016-07-29
+5166,Grace Salami,Female,1976-05-06,Lagos,2020-06-13
+5167,Funmi Olawale,Female,1963-10-04,Enugu,2017-08-21
+5168,Joshua Chukwu,Male,2000-03-06,Lagos,2024-12-30
+5169,Hauwa Ibrahim,Female,1978-05-09,Port Harcourt,2018-01-05
+5170,Emeka Okonkwo,Male,1963-07-21,Lagos,2020-04-10
+5171,Abigail Chukwu,Female,2002-10-26,Lagos,2025-02-07
+5172,Zainab Akinola,Female,1982-06-19,Lagos,2021-10-16
+5173,Fatima Okonkwo,Female,1969-02-05,Abuja,2020-08-13
+5174,Rita Adebayo,Female,1965-02-11,Abuja,2023-03-24
+5175,Kelechi Okoro,Male,1983-10-19,Lagos,2018-12-15
+5176,Grace Nnamdi,Female,1998-04-12,Lagos,2024-04-07
+5177,Maryam Okonkwo,Female,1977-01-06,Lagos,2024-11-02
+5178,Funmi Olawale,Female,1962-05-06,Enugu,2017-01-04
+5179,Fatima Ibrahim,Female,2004-09-03,Enugu,2021-04-06
+5180,Nneka Okonkwo,Female,1994-12-23,Lagos,2018-11-29
+5181,Musa Balogun,Male,1966-12-03,Lagos,2023-01-19
+5182,Tolu Nnamdi,Female,2006-01-24,Abuja,2017-03-11
+5183,Tunde Salami,Male,1995-10-23,Enugu,2024-01-09
+5184,Sade Abdullahi,Female,1980-05-13,Lagos,2025-03-03
+5185,Ade Balogun,Male,1978-03-07,Lagos,2022-09-18
+5186,Esther Eze,Female,1969-12-06,Enugu,2019-02-26
+5187,Joshua Ogunleye,Male,1963-04-03,Port Harcourt,2018-09-28
+5188,Maryam Abdullahi,Female,1990-12-19,Lagos,2021-05-10
+5189,Amara Okafor,Female,1971-06-23,Lagos,2021-06-08
+5190,Hauwa Olawale,Female,1967-04-01,Port Harcourt,2019-01-10
+5191,Ayo Okonkwo,Male,1987-07-06,Lagos,2016-06-20
+5192,Samuel Balogun,Male,1963-04-12,Kano,2021-09-26
+5193,Jide Salami,Male,1980-03-13,Ibadan,2016-12-05
+5194,Nneka Bello,Female,1991-02-10,Abuja,2021-04-30
+5195,Fatima Danjuma,Female,1990-07-08,Lagos,2023-06-18
+5196,Sade Okafor,Female,1974-01-27,Ibadan,2023-12-08
+5197,Grace Balogun,Female,1960-02-11,Abuja,2021-05-20
+5198,Fatima Nwosu,Female,1976-03-07,Lagos,2016-06-14
+5199,David Okoro,Male,1980-01-24,Abuja,2023-02-28
+5200,Uche Lawal,Male,2003-05-01,Lagos,2017-08-14
+5201,David Lawal,Male,1985-05-13,Abuja,2019-02-20
+5202,Lola Chukwu,Female,1993-03-31,,2025-03-10
+5203,Gbenga Nnamdi,Male,1962-12-13,Kano,2018-12-28
+5204,Wale Ogunleye,Male,1996-07-18,Lagos,2022-09-16
+5205,Hauwa Nwosu,Female,1960-10-20,Ibadan,2016-07-17
+5206,Obi Balogun,Male,2004-04-07,Port Harcourt,2021-01-30
+5207,Wale Abdullahi,Male,1999-01-31,Port Harcourt,2018-07-22
+5208,Wale Akinola,Male,1963-10-21,Abuja,2017-05-02
+5209,Hauwa Ogunleye,Female,1998-04-14,Enugu,2019-03-10
+5210,Ayo Musa,Male,1987-05-18,Abuja,2023-07-21
+5211,Tunde Okonkwo,Male,1989-12-29,Abuja,2023-02-06
+5212,Peace Balogun,Female,1999-03-02,Abuja,2025-03-14
+5213,Aisha Akinola,Female,1976-10-22,Enugu,2025-02-12
+5214,Kelechi Salami,Male,2003-12-27,Kano,2016-11-21
+5215,Kemi Bello,Female,1991-09-16,Kano,2025-01-20
+5216,Grace Adebayo,Female,2002-06-15,Abuja,2019-07-15
+5217,Uche Chukwu,Male,1987-11-05,Port Harcourt,2025-03-06
+5218,Wale Adeyemi,Male,1989-01-22,Abuja,2023-08-05
+5219,Esther Okafor,Female,1975-07-25,Port Harcourt,2016-01-01
+5220,Funmi Olawale,Female,1970-04-16,Ibadan,2017-11-20
+5221,Ade Eze,Male,1981-04-26,Ibadan,2020-10-28
+5222,Samuel Chukwu,Male,1974-03-28,Port Harcourt,2016-11-12
+5223,Amara Okoro,Female,1967-01-23,Ibadan,2023-08-12
+5224,Nneka Salami,Female,1963-02-23,Lagos,2023-09-10
+5225,Grace Eze,Female,1972-05-11,Ibadan,2016-01-09
+5226,Joshua Lawal,Male,1971-07-23,Ibadan,2019-06-25
+5227,Dayo Balogun,Male,1996-11-21,Abuja,2020-06-11
+5228,Femi Okoro,Male,1983-04-19,Ibadan,2022-01-17
+5229,Nneka Adebayo,Female,1963-09-02,Abuja,2016-07-28
+5230,Dayo Danjuma,Male,2001-03-06,Kano,2019-04-03
+5231,Maryam Nnamdi,Female,1968-02-05,Port Harcourt,2016-05-30
+5232,Aisha Danjuma,Female,1983-08-20,Ibadan,2017-01-27
+5233,Amara Nwosu,Female,1990-05-31,Abuja,2020-11-06
+5234,Kelechi Nwosu,Male,1988-01-11,Abuja,2020-12-23
+5235,Ngozi Nwosu,Female,1991-06-19,Lagos,2017-08-08
+5236,Musa Olawale,Male,2000-01-11,Abuja,2018-11-28
+5237,Grace Okoro,Female,1974-05-06,Lagos,2024-12-06
+5238,Fatima Abdullahi,Female,1967-03-10,Lagos,2020-03-08
+5239,Fatima Eze,Female,1992-09-20,Lagos,2021-08-12
+5240,Hauwa Balogun,Female,2003-06-07,Lagos,2019-06-12
+5241,Kola Nwosu,Male,1998-08-06,Port Harcourt,2016-04-05
+5242,Abigail Ogunleye,Female,1977-06-21,Abuja,2020-04-24
+5243,Blessing Balogun,Female,1980-12-05,Lagos,2024-12-14
+5244,Peace Lawal,Female,2000-10-26,Lagos,2022-05-04
+5245,Esther Ibrahim,Female,1984-02-13,,2023-07-16
+5246,Tunde Musa,Male,1960-04-28,Port Harcourt,2022-12-08
+5247,Zainab Olawale,Female,1968-10-08,Abuja,2019-09-15
+5248,Uche Adebayo,Male,1999-05-02,Lagos,2024-02-16
+5249,Ife Abdullahi,Female,1962-07-12,Enugu,2018-10-09
+5250,Sade Olawale,Female,1972-01-31,Lagos,2017-07-26
+5251,Musa Nwosu,Male,1986-10-19,Abuja,2024-02-27
+5252,Joshua Chukwu,Male,2005-06-17,Abuja,2016-05-01
+5253,Yusuf Abdullahi,Male,1967-06-25,Abuja,2020-01-10
+5254,Ibrahim Olawale,Male,1980-07-02,Enugu,2022-07-19
+5255,Kemi Ibrahim,Female,1993-02-25,Lagos,2016-06-29
+5256,Blessing Okafor,Female,1971-07-31,Lagos,2024-11-25
+5257,Dayo Ogunleye,Male,1985-12-22,Lagos,2022-01-29
+5258,Femi Musa,Male,1984-11-02,Lagos,2020-05-18
+5259,Ibrahim Okafor,Male,1997-02-25,Abuja,2017-02-17
+5260,Ngozi Okonkwo,Female,1989-01-14,Lagos,2021-10-10
+5261,Peace Adebayo,Female,1996-01-26,Lagos,2016-09-28
+5262,Ade Okafor,Male,1971-05-19,Kano,2016-10-24
+5263,Segun Olawale,Male,1987-05-06,Enugu,2020-06-22
+5264,Maryam Abdullahi,Female,1974-01-09,Lagos,2022-12-11
+5265,Joshua Eze,Male,1968-02-22,Port Harcourt,2021-08-01
+5266,Aisha Musa,Female,1967-09-07,Lagos,2016-10-21
+5267,Aisha Chukwu,Female,1995-03-01,Lagos,2018-09-27
+5268,Tolu Abdullahi,Female,1971-09-27,Lagos,2016-10-11
+5269,Nneka Salami,Female,1980-11-17,Lagos,2017-09-09
+5270,Emeka Danjuma,Male,2000-03-14,Lagos,2022-09-25
+5271,Zainab Olawale,Female,1960-02-04,Lagos,2017-11-30
+5272,Yusuf Salami,Male,1973-04-22,Enugu,2024-03-29
+5273,Funmi Akinola,Female,2002-03-12,Lagos,2016-10-03
+5274,Joshua Abdullahi,Male,1985-04-20,Abuja,2023-12-11
+5275,Peace Nnamdi,Female,1979-05-19,Port Harcourt,2023-04-20
+5276,Mercy Okonkwo,Female,1984-02-21,Port Harcourt,2019-11-06
+5277,Zainab Nwosu,Female,1978-03-22,Port Harcourt,2022-01-10
+5278,Gbenga Adebayo,Male,1974-02-16,Abuja,2021-11-01
+5279,Tunde Nnamdi,Male,1994-11-23,Ibadan,2018-09-02
+5280,Rita Olawale,Female,1993-07-17,Port Harcourt,2022-08-06
+5281,Tobi Bello,Male,1976-09-16,Kano,2016-04-02
+5282,Kemi Bello,Female,2002-04-01,Abuja,2020-10-18
+5283,Kemi Olawale,Female,1965-03-27,Ibadan,2018-11-15
+5284,Fatima Chukwu,Female,1979-11-04,Abuja,2019-11-05
+5285,Yusuf Adeyemi,Male,1976-06-10,Lagos,2018-02-23
+5286,Esther Lawal,Female,1966-04-28,Lagos,2019-01-03
+5287,Fatima Balogun,Female,2001-11-18,Ibadan,2017-11-07
+5288,Dayo Abdullahi,Male,1976-03-01,Enugu,2016-08-31
+5289,Segun Adeyemi,Male,2000-07-17,Enugu,2017-07-16
+5290,Dayo Bello,Male,1965-02-04,Abuja,2018-07-15
+5291,Femi Danjuma,Male,1974-01-24,,2020-05-16
+5292,Gbenga Nnamdi,Male,1993-12-29,Kano,2018-12-31
+5293,Chidi Bello,Male,2005-02-05,Kano,2016-08-01
+5294,Funmi Olawale,Female,1975-02-17,Abuja,2024-08-01
+5295,Ade Olawale,Male,1976-04-27,Ibadan,2021-04-01
+5296,Ibrahim Akinola,Male,2001-10-02,Lagos,2023-02-07
+5297,Musa Salami,Male,2001-12-05,Port Harcourt,2020-08-23
+5298,Chidi Ibrahim,Male,1979-12-18,Lagos,2024-02-17
+5299,Ife Adeyemi,Female,1984-04-18,Ibadan,2020-04-08
+5300,Tunde Nwosu,Male,1972-01-15,Kano,2019-11-12
