@@ -1,8 +1,6 @@
 # Project 04: Employee Workforce Analysis
 
 **Level:** Beginner
-**Database:** `p4_hr_db`
-**Solution release date:** [add date]
 
 ## Overview
 You have just joined a growing company as a junior HR data analyst. Management wants to understand the workforce: who the highest earners are, how salaries compare across departments and genders, how hiring has changed over the years, and which departments perform best. In this project you will set up a PostgreSQL database, clean the data, explore it, and answer 10 business questions using SQL. It is ideal for anyone starting their SQL journey.
