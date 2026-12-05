@@ -1,7 +1,6 @@
 # Project 02: Food Delivery Orders Analysis
 
 **Level:** Beginner
-**Database:** `p2_food_delivery_db`
 
 ## Overview
 You have just joined a food delivery startup as a junior data analyst. The team wants to understand which cuisines earn the most, which cities deliver fastest, how customers pay, and when orders come in. In this project you will set up a PostgreSQL database, clean the data, explore it, and answer 10 business questions using SQL. It is ideal for anyone starting their SQL journey.
