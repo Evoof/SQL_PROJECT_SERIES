@@ -1,8 +1,6 @@
 # Project 05: Bank Transactions Analysis
 
 **Level:** Intermediate
-**Database:** `p5_bank_db`
-**Solution release date:** [add date]
 
 ## Overview
 You have just joined a digital bank as a data analyst. The product team wants to understand how customers use their accounts: which channels fail the most, who the top customers are, how transaction volume changes through the year, and which customers are inactive. Unlike the earlier projects, this one has **three related tables**, so you will need to join them. You will set up the database, clean the data, explore it, and answer 10 business questions using SQL. It is ideal for anyone who is comfortable with SQL basics and ready for the next step.
