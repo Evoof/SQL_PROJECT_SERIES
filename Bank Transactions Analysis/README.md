@@ -257,8 +257,8 @@ ORDER BY total_value;
 SELECT 
 	CASE
 		WHEN EXTRACT(YEAR FROM AGE(DATE '2025-12-31', c.date_of_birth)) < 25 THEN 'under 25'
-		WHEN EXTRACT(YEAR FROM AGE('2025-12-31', c.date_of_birth)) BETWEEN 25 AND 34 THEN '25 to 34'
-		WHEN EXTRACT(YEAR FROM AGE('2025-12-31', c.date_of_birth)) BETWEEN 35 AND 44 THEN '35 to 44'
+		WHEN EXTRACT(YEAR FROM AGE(DATE '2025-12-31', c.date_of_birth)) BETWEEN 25 AND 34 THEN '25 to 34'
+		WHEN EXTRACT(YEAR FROM AGE(DATE '2025-12-31', c.date_of_birth)) BETWEEN 35 AND 44 THEN '35 to 44'
 		ELSE '45 and above'
 	END AS age_group,
 	COUNT(*) AS total_transactions,
