@@ -1,8 +1,6 @@
 # Project 06: Movie Streaming Analysis
 
 **Level:** Intermediate
-**Database:** `p6_streaming_db`
-**Solution release date:** [add date]
 
 ## Overview
 You have just joined a movie streaming platform as a data analyst. The content team wants to know which genres and movies viewers love, how watching habits differ between subscription plans, which users and movies are inactive, and how often viewers finish what they start. This project has **three related tables**, so you will practise joining them. You will set up the database, clean the data, explore it, and answer 10 business questions using SQL. It is a friendly step up for anyone who has finished the beginner projects.
