@@ -1,0 +1,61 @@
+room_id,branch,room_type,floor,capacity,price_per_night
+101,Lagos,Standard,2,2,30500
+102,Lagos,Standard,1,2,29500
+103,Lagos,Standard,2,2,30500
+104,Lagos,Standard,5,2,30500
+105,Lagos,Deluxe,7,2,48000
+106,Lagos,Executive,6,3,74500
+107,Lagos,Standard,3,2,32000
+108,Lagos,Standard,2,2,29000
+109,Lagos,Standard,5,2,29500
+110,Lagos,Standard,8,2,30000
+111,Lagos,Deluxe,3,2,47000
+112,Lagos,Standard,1,2,29500
+113,Lagos,Standard,7,2,32000
+114,Lagos,Deluxe,6,2,50000
+115,Lagos,Standard,8,2,30500
+116,Lagos,Deluxe,4,2,49000
+117,Lagos,Deluxe,6,2,52000
+118,Lagos,Deluxe,1,2,51500
+119,Lagos,Standard,1,2,28500
+120,Lagos,Deluxe,5,2,49500
+121,Lagos,Suite,4,4,131500
+122,Lagos,Standard,2,2,30000
+123,Lagos,Executive,1,3,74000
+124,Lagos,Suite,8,4,138500
+125,Abuja,Standard,1,2,27000
+126,Abuja,Deluxe,2,2,43500
+127,Abuja,Standard,5,2,26000
+128,Abuja,Standard,4,2,28000
+129,Abuja,Executive,1,3,71000
+130,Abuja,Standard,5,2,29500
+131,Abuja,Suite,6,4,130500
+132,Abuja,Deluxe,5,2,44500
+133,Abuja,Deluxe,5,2,44000
+134,Abuja,Deluxe,2,2,47000
+135,Abuja,Standard,3,2,26500
+136,Abuja,Deluxe,8,2,42000
+137,Abuja,Standard,8,2,27500
+138,Abuja,Standard,3,2,29500
+139,Abuja,Standard,6,2,28000
+140,Abuja,Standard,8,2,28500
+141,Abuja,Standard,7,2,27000
+142,Abuja,Deluxe,8,2,47500
+143,Abuja,Standard,6,2,27000
+144,Abuja,Deluxe,6,2,43500
+145,Port Harcourt,Suite,1,4,106500
+146,Port Harcourt,Standard,7,2,26500
+147,Port Harcourt,Standard,8,2,27000
+148,Port Harcourt,Standard,3,2,24500
+149,Port Harcourt,Deluxe,5,2,38000
+150,Port Harcourt,Standard,3,2,26000
+151,Port Harcourt,Standard,2,2,25500
+152,Port Harcourt,Standard,1,2,25000
+153,Port Harcourt,Deluxe,3,2,39500
+154,Port Harcourt,Standard,3,2,26500
+155,Port Harcourt,Deluxe,6,2,41500
+156,Port Harcourt,Deluxe,5,2,43000
+157,Port Harcourt,Standard,2,2,26500
+158,Port Harcourt,Standard,3,2,24500
+159,Port Harcourt,Deluxe,3,2,42500
+160,Port Harcourt,Executive,5,3,62500

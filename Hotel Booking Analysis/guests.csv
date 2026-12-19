@@ -1,0 +1,301 @@
+guest_id,guest_name,gender,age,city,loyalty_tier
+2001,Lola Musa,Female,29,Lagos,Standard
+2002,Kemi Balogun,Female,38,Abuja,Standard
+2003,Rita Adebayo,Female,64,Port Harcourt,Silver
+2004,Rita Chukwu,Female,27,Ibadan,Standard
+2005,Grace Eze,Female,34,Abuja,Standard
+2006,Ibrahim Adeyemi,Male,47,Abuja,Standard
+2007,Ayo Nnamdi,Male,47,Lagos,Gold
+2008,Daniel Adebayo,Male,60,Lagos,Standard
+2009,Mercy Okonkwo,Female,20,Port Harcourt,Standard
+2010,Dayo Balogun,Male,56,Abuja,Silver
+2011,Ibrahim Balogun,Male,62,Abuja,Standard
+2012,Dayo Chukwu,Male,48,Lagos,Standard
+2013,Wale Okafor,Male,23,Lagos,Standard
+2014,Blessing Danjuma,Female,54,Lagos,Standard
+2015,Femi Nnamdi,Male,22,,Standard
+2016,Kelechi Nnamdi,Male,27,Kano,Silver
+2017,David Salami,Male,47,Abuja,Standard
+2018,Jide Danjuma,Male,57,Abuja,Gold
+2019,Tunde Nnamdi,Male,61,Abuja,Standard
+2020,Uche Ibrahim,Male,37,Lagos,Standard
+2021,Fatima Salami,Female,64,Abuja,Standard
+2022,Sade Abdullahi,Female,64,Abuja,Standard
+2023,Ade Chukwu,Male,32,Ibadan,Standard
+2024,Nneka Okonkwo,Female,41,Kano,Standard
+2025,Hauwa Olawale,Female,54,Lagos,Silver
+2026,Kemi Adeyemi,Female,51,Ibadan,Standard
+2027,Ayo Adebayo,Male,38,Port Harcourt,Standard
+2028,Obi Okafor,Male,32,Abuja,Silver
+2029,Wale Musa,Male,37,Lagos,Standard
+2030,Kola Danjuma,Male,59,Lagos,Standard
+2031,Femi Nnamdi,Male,51,Enugu,Gold
+2032,Grace Okonkwo,Female,45,Lagos,Standard
+2033,Lola Akinola,Female,37,Lagos,Standard
+2034,Tunde Nnamdi,Male,21,Ibadan,Standard
+2035,Lola Balogun,Female,30,Lagos,Standard
+2036,Zainab Ogunleye,Female,20,Lagos,Standard
+2037,Amara Balogun,Female,49,Port Harcourt,Standard
+2038,Sade Adebayo,Female,31,Abuja,Standard
+2039,Funmi Abdullahi,Female,39,Lagos,Standard
+2040,Emeka Olawale,Male,52,Port Harcourt,Standard
+2041,Gbenga Lawal,Male,21,Lagos,Standard
+2042,Funmi Akinola,Female,56,Ibadan,Standard
+2043,Funmi Okafor,Female,47,Lagos,Silver
+2044,Samuel Olawale,Male,63,Enugu,Silver
+2045,Ngozi Akinola,Female,23,Lagos,Gold
+2046,Chidi Bello,Male,28,Lagos,Standard
+2047,Jide Okonkwo,Male,65,Enugu,Gold
+2048,Kelechi Nnamdi,Male,21,Lagos,Standard
+2049,Obi Lawal,Male,54,Enugu,Standard
+2050,Ibrahim Lawal,Male,65,Ibadan,Standard
+2051,Segun Adeyemi,Male,35,Kano,Standard
+2052,Nneka Lawal,Female,48,Ibadan,Silver
+2053,Amara Olawale,Female,57,Lagos,Standard
+2054,Gbenga Ogunleye,Male,33,Lagos,Silver
+2055,Victor Abdullahi,Male,46,Ibadan,Standard
+2056,Jide Nwosu,Male,48,Kano,Silver
+2057,Chidi Nnamdi,Male,25,Ibadan,Gold
+2058,Ibrahim Bello,Male,62,Kano,Silver
+2059,Zainab Abdullahi,Female,27,Port Harcourt,Gold
+2060,Blessing Ogunleye,Female,29,Lagos,Gold
+2061,Esther Bello,Female,60,Lagos,Standard
+2062,Yusuf Nwosu,Male,53,Kano,Gold
+2063,Zainab Chukwu,Female,38,Kano,Standard
+2064,David Musa,Male,38,Abuja,Standard
+2065,Sade Musa,Female,40,Port Harcourt,Silver
+2066,Kelechi Ogunleye,Male,46,Lagos,Silver
+2067,Zainab Salami,Female,25,Kano,Standard
+2068,Wale Okafor,Male,57,Abuja,Gold
+2069,Yetunde Abdullahi,Female,47,Abuja,Standard
+2070,Lola Okoro,Female,46,Lagos,Silver
+2071,Zainab Chukwu,Female,51,,Standard
+2072,Nneka Abdullahi,Female,63,Abuja,Standard
+2073,Segun Ibrahim,Male,28,Lagos,Silver
+2074,Blessing Bello,Female,22,Port Harcourt,Gold
+2075,Grace Danjuma,Female,20,Kano,Silver
+2076,Tunde Adeyemi,Male,31,Port Harcourt,Silver
+2077,Kemi Okonkwo,Female,50,Abuja,Gold
+2078,Femi Bello,Male,64,Ibadan,Standard
+2079,Esther Nnamdi,Female,63,Lagos,Standard
+2080,Emeka Lawal,Male,45,Abuja,Standard
+2081,Ngozi Olawale,Female,58,Enugu,Standard
+2082,Tolu Balogun,Female,63,Lagos,Silver
+2083,Blessing Bello,Female,34,Abuja,Standard
+2084,Obi Okoro,Male,52,Kano,Silver
+2085,Gbenga Olawale,Male,30,Enugu,Silver
+2086,Kola Okonkwo,Male,29,Abuja,Standard
+2087,Zainab Adebayo,Female,46,Kano,Standard
+2088,Abigail Okafor,Female,61,Ibadan,Standard
+2089,Hauwa Akinola,Female,31,Lagos,Standard
+2090,Aisha Balogun,Female,59,Lagos,Standard
+2091,Daniel Abdullahi,Male,41,Enugu,Gold
+2092,Chidi Eze,Male,29,Port Harcourt,Standard
+2093,Abigail Lawal,Female,60,Abuja,Silver
+2094,Ade Lawal,Male,41,Lagos,Standard
+2095,Fatima Nnamdi,Female,36,Kano,Gold
+2096,Kola Okonkwo,Male,36,Lagos,Standard
+2097,Esther Okafor,Female,53,Lagos,Standard
+2098,Sade Olawale,Female,25,Abuja,Standard
+2099,Funmi Danjuma,Female,45,Abuja,Standard
+2100,Yusuf Ogunleye,Male,51,Lagos,Silver
+2101,Blessing Bello,Female,40,Lagos,Standard
+2102,Samuel Akinola,Male,31,Kano,Standard
+2103,Yetunde Ibrahim,Female,61,Lagos,Standard
+2104,Uche Balogun,Male,65,Port Harcourt,Standard
+2105,Esther Nwosu,Female,48,Lagos,Standard
+2106,Funmi Bello,Female,30,Port Harcourt,Standard
+2107,Daniel Salami,Male,35,Abuja,Silver
+2108,Musa Musa,Male,57,Lagos,Gold
+2109,Yetunde Nwosu,Female,44,Kano,Standard
+2110,Amara Ibrahim,Female,37,Abuja,Gold
+2111,Abigail Adeyemi,Female,42,Abuja,Silver
+2112,Wale Ogunleye,Male,60,Lagos,Standard
+2113,Tolu Olawale,Female,46,Lagos,Gold
+2114,Fatima Adeyemi,Female,33,Abuja,Standard
+2115,Victor Bello,Male,40,Ibadan,Standard
+2116,Yetunde Olawale,Female,53,Port Harcourt,Silver
+2117,Ade Ogunleye,Male,30,Port Harcourt,Silver
+2118,Zainab Ogunleye,Female,36,Lagos,Standard
+2119,Kola Eze,Male,27,Lagos,Silver
+2120,Yetunde Bello,Female,56,Abuja,Silver
+2121,Nneka Balogun,Female,38,Lagos,Gold
+2122,Yetunde Salami,Female,49,Lagos,Standard
+2123,Ngozi Bello,Female,46,Abuja,Standard
+2124,Ibrahim Eze,Male,62,Abuja,Gold
+2125,Ibrahim Akinola,Male,24,Kano,Gold
+2126,Sade Akinola,Female,32,Port Harcourt,Silver
+2127,Fatima Adebayo,Female,40,Port Harcourt,Standard
+2128,Ayo Okonkwo,Male,56,Port Harcourt,Gold
+2129,Chidi Okafor,Male,50,Abuja,Gold
+2130,Nneka Musa,Female,38,Kano,Silver
+2131,Esther Ibrahim,Female,25,Kano,Standard
+2132,Ife Akinola,Female,31,Lagos,Gold
+2133,Tolu Salami,Female,42,Lagos,Silver
+2134,Funmi Okonkwo,Female,64,,Standard
+2135,Ngozi Okafor,Female,25,Lagos,Gold
+2136,Uche Nwosu,Male,35,Lagos,Gold
+2137,Gbenga Musa,Male,60,Lagos,Silver
+2138,Joshua Bello,Male,25,Abuja,Silver
+2139,Gbenga Nnamdi,Male,41,Lagos,Silver
+2140,Ife Adebayo,Female,37,Kano,Standard
+2141,Victor Nwosu,Male,62,Lagos,Standard
+2142,Zainab Okoro,Female,50,Lagos,Standard
+2143,Ayo Okonkwo,Male,57,Port Harcourt,Silver
+2144,Bisi Abdullahi,Female,58,Enugu,Gold
+2145,Uche Ibrahim,Male,54,Port Harcourt,Silver
+2146,Blessing Akinola,Female,32,Port Harcourt,Gold
+2147,Emeka Olawale,Male,37,Abuja,Standard
+2148,Yetunde Adebayo,Female,53,Port Harcourt,Standard
+2149,Daniel Ogunleye,Male,31,Ibadan,Standard
+2150,Ayo Adebayo,Male,47,Kano,Standard
+2151,Tobi Adebayo,Male,42,Enugu,Standard
+2152,Kemi Bello,Female,49,Lagos,Standard
+2153,Yusuf Nnamdi,Male,56,Port Harcourt,Gold
+2154,Kelechi Adeyemi,Male,59,Port Harcourt,Gold
+2155,Jide Okoro,Male,29,Kano,Standard
+2156,Amara Adeyemi,Female,37,Enugu,Standard
+2157,Chiamaka Akinola,Female,43,Kano,Standard
+2158,Lola Musa,Female,23,Abuja,Gold
+2159,Fatima Eze,Female,41,Kano,Silver
+2160,Zainab Okafor,Female,54,Lagos,Standard
+2161,Emeka Adeyemi,Male,26,Abuja,Standard
+2162,Yusuf Okafor,Male,41,Lagos,Standard
+2163,Nneka Musa,Female,57,Kano,Gold
+2164,Kemi Balogun,Female,34,Abuja,Standard
+2165,Grace Balogun,Female,63,Lagos,Silver
+2166,Nneka Okoro,Female,34,Port Harcourt,Standard
+2167,Dayo Okonkwo,Male,45,Ibadan,Standard
+2168,Mercy Okafor,Female,31,Port Harcourt,Standard
+2169,Gbenga Eze,Male,43,Port Harcourt,Standard
+2170,Daniel Danjuma,Male,48,Lagos,Standard
+2171,Victor Nwosu,Male,53,Abuja,Standard
+2172,Lola Lawal,Female,38,Ibadan,Standard
+2173,Abigail Chukwu,Female,20,Lagos,Standard
+2174,Ibrahim Ibrahim,Male,65,Lagos,Standard
+2175,Daniel Nnamdi,Male,28,Lagos,Gold
+2176,Grace Lawal,Female,62,Ibadan,Standard
+2177,Zainab Abdullahi,Female,49,Lagos,Gold
+2178,Ngozi Musa,Female,39,Kano,Standard
+2179,Kemi Akinola,Female,39,Port Harcourt,Standard
+2180,Ade Chukwu,Male,59,Ibadan,Silver
+2181,Lola Balogun,Female,38,Enugu,Standard
+2182,Lola Musa,Female,23,Abuja,Standard
+2183,Rita Adebayo,Female,61,Ibadan,Standard
+2184,Joshua Nwosu,Male,54,Kano,Standard
+2185,Rita Musa,Female,33,Lagos,Standard
+2186,Emeka Chukwu,Male,29,Lagos,Standard
+2187,Mercy Bello,Female,53,Enugu,Silver
+2188,Ade Musa,Male,27,Lagos,Gold
+2189,Nneka Bello,Female,45,Abuja,Silver
+2190,Kemi Eze,Female,41,Lagos,Standard
+2191,Maryam Okoro,Female,32,Lagos,Gold
+2192,Wale Chukwu,Male,65,Enugu,Standard
+2193,Maryam Nnamdi,Female,35,Lagos,Standard
+2194,Joshua Abdullahi,Male,47,Lagos,Gold
+2195,Yetunde Okonkwo,Female,60,Port Harcourt,Silver
+2196,Nneka Okafor,Female,58,Lagos,Silver
+2197,David Salami,Male,57,Port Harcourt,Standard
+2198,Aisha Bello,Female,38,Ibadan,Standard
+2199,Rita Adebayo,Female,62,Kano,Standard
+2200,Emeka Danjuma,Male,27,Ibadan,Standard
+2201,Obi Adeyemi,Male,61,Lagos,Standard
+2202,Wale Eze,Male,65,,Standard
+2203,Dayo Lawal,Male,65,Lagos,Silver
+2204,Sade Eze,Female,62,Abuja,Standard
+2205,Joshua Danjuma,Male,38,Lagos,Standard
+2206,Mercy Nwosu,Female,38,Lagos,Standard
+2207,Esther Lawal,Female,20,Port Harcourt,Gold
+2208,Daniel Okonkwo,Male,35,Abuja,Silver
+2209,Zainab Lawal,Female,58,Enugu,Gold
+2210,Fatima Musa,Female,25,Enugu,Standard
+2211,Victor Nwosu,Male,20,Ibadan,Gold
+2212,Chidi Adebayo,Male,20,Enugu,Standard
+2213,Femi Olawale,Male,47,Port Harcourt,Silver
+2214,Dayo Abdullahi,Male,60,Abuja,Standard
+2215,David Eze,Male,21,Port Harcourt,Standard
+2216,Chiamaka Adeyemi,Female,48,Abuja,Standard
+2217,Emeka Olawale,Male,64,Lagos,Silver
+2218,Kelechi Ogunleye,Male,37,Lagos,Standard
+2219,Rita Ibrahim,Female,49,Kano,Standard
+2220,Rita Ibrahim,Female,63,Lagos,Silver
+2221,Yusuf Musa,Male,23,Lagos,Silver
+2222,Tobi Danjuma,Male,36,Port Harcourt,Gold
+2223,Abigail Ibrahim,Female,59,Port Harcourt,Standard
+2224,Victor Eze,Male,42,Lagos,Standard
+2225,Grace Ibrahim,Female,31,Lagos,Standard
+2226,Peace Balogun,Female,23,Kano,Gold
+2227,Kemi Eze,Female,38,Port Harcourt,Gold
+2228,Tunde Salami,Male,45,Port Harcourt,Standard
+2229,Sade Eze,Female,27,Lagos,Silver
+2230,Ibrahim Adeyemi,Male,43,Abuja,Standard
+2231,Gbenga Akinola,Male,51,Lagos,Gold
+2232,Ayo Lawal,Male,56,Lagos,Standard
+2233,Emeka Okoro,Male,49,Lagos,Silver
+2234,Obi Okonkwo,Male,40,Kano,Standard
+2235,Tunde Bello,Male,31,Abuja,Silver
+2236,Rita Danjuma,Female,28,Lagos,Gold
+2237,Musa Nnamdi,Male,57,Lagos,Silver
+2238,Uche Olawale,Male,36,Kano,Silver
+2239,Ife Okoro,Female,51,Abuja,Silver
+2240,Ayo Danjuma,Male,34,Port Harcourt,Standard
+2241,Grace Chukwu,Female,63,Abuja,Standard
+2242,Nneka Adeyemi,Female,33,Lagos,Standard
+2243,Rita Nwosu,Female,32,Ibadan,Standard
+2244,Chidi Musa,Male,52,Port Harcourt,Standard
+2245,Bisi Chukwu,Female,49,Enugu,Standard
+2246,Mercy Salami,Female,39,Abuja,Standard
+2247,Ibrahim Lawal,Male,24,Lagos,Standard
+2248,Kelechi Okoro,Male,41,Port Harcourt,Standard
+2249,Emeka Ogunleye,Male,54,Lagos,Standard
+2250,Yusuf Olawale,Male,31,Lagos,Silver
+2251,Victor Adeyemi,Male,63,Abuja,Silver
+2252,Mercy Eze,Female,35,Lagos,Standard
+2253,Chidi Balogun,Male,20,Abuja,Standard
+2254,Aisha Eze,Female,40,Port Harcourt,Standard
+2255,Kola Eze,Male,36,Abuja,Silver
+2256,Grace Okafor,Female,48,Abuja,Standard
+2257,David Chukwu,Male,43,Lagos,Silver
+2258,Hauwa Olawale,Female,25,Abuja,Standard
+2259,Mercy Bello,Female,55,Abuja,Standard
+2260,Ngozi Olawale,Female,57,Lagos,Standard
+2261,Kelechi Ibrahim,Male,24,Port Harcourt,Silver
+2262,Yusuf Adebayo,Male,39,Abuja,Standard
+2263,Yetunde Bello,Female,20,Port Harcourt,Silver
+2264,Fatima Okoro,Female,58,Abuja,Standard
+2265,Chiamaka Adebayo,Female,48,Abuja,Standard
+2266,David Musa,Male,56,Enugu,Silver
+2267,Hauwa Ogunleye,Female,47,,Silver
+2268,Ade Adebayo,Male,65,Enugu,Standard
+2269,Joshua Okonkwo,Male,20,Port Harcourt,Silver
+2270,Funmi Abdullahi,Female,38,Kano,Standard
+2271,Tunde Okonkwo,Male,54,Enugu,Standard
+2272,Ife Okoro,Female,25,Port Harcourt,Silver
+2273,Lola Abdullahi,Female,22,Lagos,Standard
+2274,Blessing Ibrahim,Female,58,Abuja,Silver
+2275,Tobi Adebayo,Male,21,Kano,Silver
+2276,Kola Olawale,Male,47,Ibadan,Gold
+2277,Amara Musa,Female,27,Enugu,Standard
+2278,Blessing Ibrahim,Female,42,Ibadan,Standard
+2279,Tolu Danjuma,Female,52,Kano,Standard
+2280,Ibrahim Ibrahim,Male,47,Lagos,Standard
+2281,Uche Nwosu,Male,38,Lagos,Gold
+2282,Yetunde Danjuma,Female,33,Lagos,Standard
+2283,Esther Adebayo,Female,27,Lagos,Standard
+2284,Dayo Musa,Male,29,Abuja,Standard
+2285,Ayo Olawale,Male,56,Kano,Silver
+2286,Ayo Danjuma,Male,47,Lagos,Standard
+2287,Kola Lawal,Male,45,Abuja,Standard
+2288,Kola Danjuma,Male,59,Kano,Silver
+2289,Wale Adebayo,Male,65,Port Harcourt,Standard
+2290,Bisi Ogunleye,Female,42,Ibadan,Silver
+2291,Blessing Nnamdi,Female,39,Port Harcourt,Standard
+2292,Ife Lawal,Female,37,Lagos,Standard
+2293,Bisi Abdullahi,Female,57,Enugu,Standard
+2294,Hauwa Adeyemi,Female,30,Enugu,Standard
+2295,Mercy Akinola,Female,62,Lagos,Standard
+2296,Bisi Bello,Female,47,Lagos,Standard
+2297,Maryam Danjuma,Female,51,Lagos,Standard
+2298,Gbenga Okonkwo,Male,60,Abuja,Silver
+2299,Sade Eze,Female,41,Lagos,Standard
+2300,Tolu Nnamdi,Female,58,Lagos,Silver
