@@ -2,7 +2,6 @@
 
 **Level:** Intermediate
 **Database:** `p7_hotel_db`
-**Solution release date:** [add date]
 
 ## Overview
 You have just joined a hotel group with three branches as a data analyst. Management wants to know which branches and room types earn the most, which guests spend the most, how many bookings get cancelled, and which guests and rooms are sitting idle. This project has **three related tables**, so you will practise joining them. You will set up the database, clean the data, explore it, and answer 10 business questions using SQL. It is a friendly step up for anyone who has finished the beginner projects.
