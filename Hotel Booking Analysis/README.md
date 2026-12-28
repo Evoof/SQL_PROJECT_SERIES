@@ -317,3 +317,24 @@ GROUP BY bookings.booking_channel, rooms.branch
 ORDER BY rooms.branch, total_booking DESC;
 	
 ```
+
+## Findings
+
+- **Branch Revenue**: Lagos earned the most (₦86.4M), followed by Abuja (₦78.8M) and Port Harcourt (₦57.4M). Abuja had the most completed bookings (1,003), but Lagos rooms cost more per night.
+- **Room Types**: Standard rooms brought in the most revenue (₦100.8M from 1,634 bookings), followed by Deluxe (₦85.0M). Suites earned more than Executive rooms (₦18.9M vs ₦17.9M) with far fewer bookings (77 vs 122).
+- **Length of Stay**: Guests stayed about 2 nights on average across all loyalty tiers (Standard 2.21, Gold 2.16, Silver 2.14).
+- **Cancellations**: Cancellation rates were close, with Port Harcourt highest (10.42%) and Lagos lowest (9.10%).
+- **Top Guest**: Chidi Nnamdi (Gold) spent ₦9.35M, over three times more than the next guest (₦2.83M).
+- **Idle Guests and Rooms**: 15 guests have never made a booking, and 5 rooms have never been booked.
+- **Guest Ratings**: Suites were rated highest (4.28) and Standard rooms lowest (3.50).
+- **Booking Channels**: The Website was the top channel in every branch, and Walk-in was the lowest.
+
+## Reports
+
+- **Revenue Summary**: Total revenue of about ₦222.6M from completed bookings, split by branch and room type.
+- **Trend Analysis**: Lagos bookings peaked in December (107) and were lowest in June (56).
+- **Guest Insights**: Top spenders, guests with no bookings and ratings by room type.
+
+## Conclusion
+
+This project covered database setup with related tables, data cleaning, exploration and business analysis using joins. The findings show that Lagos earns the most per booking, Standard and Deluxe rooms drive most of the revenue, and the Website is the strongest booking channel. The hotel can use these insights to fill idle rooms, promote Suites and plan for the December rush.
