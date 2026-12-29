@@ -1,8 +1,6 @@
 # Project 08: Ride-Hailing Trips Analysis
 
 **Level:** Intermediate
-**Database:** `p8_ridehailing_db`
-**Solution release date:** [add date]
 
 ## Overview
 You have just joined a ride-hailing startup as a data analyst. The operations team wants to know which cities and vehicle types earn the most, how many trips get cancelled, which drivers earn the most, and which drivers and riders are inactive. This project has **three related tables**, so you will practise joining them. You will set up the database, clean the data, explore it, and answer 10 business questions using SQL. It is a friendly step up for anyone who has finished the beginner projects.
