@@ -1,0 +1,81 @@
+﻿driver_id,driver_name,city,vehicle_type,join_date,driver_rating
+3001,Tobi Eze,Lagos,Comfort,2021-06-13,4.71
+3002,Samuel Bello,Lagos,Comfort,2024-09-19,4.45
+3003,Amara Chukwu,Abuja,Economy,2023-05-29,4.94
+3004,Tolu Adeyemi,Abuja,Bike,2022-04-18,4.49
+3005,Ade Okoro,Abuja,Economy,2023-02-15,4.22
+3006,Bisi Abdullahi,Lagos,Comfort,2023-04-21,4.16
+3007,Victor Okafor,Lagos,XL,2022-09-28,4.31
+3008,Rita Eze,Lagos,Economy,2021-12-03,4.21
+3009,Lola Balogun,Abuja,Economy,2021-09-24,4.79
+3010,Mercy Abdullahi,Ibadan,Economy,2025-02-26,4.1
+3011,Grace Bello,Lagos,Comfort,2024-12-02,4.25
+3012,David Ogunleye,Lagos,Economy,2025-06-07,4.43
+3013,Aisha Bello,Abuja,Economy,2021-09-13,4.27
+3014,Zainab Nnamdi,Lagos,Economy,2024-07-25,4.26
+3015,Segun Lawal,Ibadan,Economy,2022-12-25,4.53
+3016,Tolu Okafor,Lagos,Comfort,2022-02-14,4.46
+3017,Sade Akinola,Lagos,Economy,2022-07-03,4.61
+3018,Kola Musa,Lagos,Economy,2024-12-02,4.33
+3019,Nneka Danjuma,Lagos,XL,2024-02-18,4.09
+3020,Bisi Ogunleye,Lagos,Economy,2024-10-01,4.39
+3021,Yusuf Abdullahi,Lagos,Comfort,2022-02-26,4.75
+3022,Chidi Musa,Abuja,Economy,2024-06-10,4.9
+3023,Kola Abdullahi,Lagos,Economy,2021-07-11,4.4
+3024,Ngozi Nnamdi,Lagos,Comfort,2022-10-29,4.07
+3025,Ayo Abdullahi,Lagos,Bike,2024-01-03,4.69
+3026,Abigail Ogunleye,Port Harcourt,Comfort,2021-04-10,4.82
+3027,Tolu Nnamdi,Lagos,Economy,2022-05-11,4.68
+3028,Bisi Olawale,Lagos,Economy,2024-10-25,4.78
+3029,Fatima Akinola,Ibadan,Comfort,2022-06-18,4.14
+3030,Maryam Salami,Port Harcourt,Economy,2024-10-10,4.94
+3031,Abigail Ogunleye,Abuja,Bike,2023-08-30,4.52
+3032,David Ibrahim,Abuja,Economy,2024-10-26,4.57
+3033,Tolu Adebayo,Lagos,XL,2024-08-26,4.94
+3034,Tobi Danjuma,Ibadan,Comfort,2022-06-05,4.03
+3035,Esther Chukwu,Lagos,Economy,2023-09-26,4.38
+3036,Victor Abdullahi,Port Harcourt,Bike,2021-05-15,4.54
+3037,Nneka Okoro,Lagos,Economy,2025-02-17,4.28
+3038,Rita Chukwu,Port Harcourt,Comfort,2021-10-16,4.93
+3039,Sade Lawal,Abuja,Comfort,2022-06-26,4.69
+3040,Nneka Akinola,Port Harcourt,XL,2021-07-21,4.59
+3041,Maryam Salami,Ibadan,Comfort,2023-07-24,4.29
+3042,Nneka Ogunleye,Port Harcourt,XL,2024-09-14,4.33
+3043,Obi Ibrahim,Port Harcourt,Bike,2022-11-01,4.01
+3044,Amara Akinola,Abuja,Economy,2023-04-14,4.1
+3045,Wale Bello,Abuja,Comfort,2021-04-23,4.62
+3046,Ade Abdullahi,Abuja,Economy,2022-11-04,4.2
+3047,Segun Nnamdi,Lagos,Economy,2023-11-18,4.31
+3048,Musa Nnamdi,Lagos,Comfort,2023-03-18,4.48
+3049,Rita Musa,Lagos,Comfort,2022-09-06,4.93
+3050,Ade Chukwu,Lagos,Comfort,2024-12-25,4.56
+3051,Tolu Nwosu,Lagos,XL,2022-08-26,4.3
+3052,Musa Adebayo,Lagos,Economy,2021-09-30,4.37
+3053,Yetunde Nwosu,Port Harcourt,Economy,2022-04-05,4.4
+3054,Amara Akinola,Kano,Comfort,2022-06-22,4.26
+3055,Abigail Abdullahi,Lagos,Economy,2023-11-15,4.88
+3056,Samuel Ogunleye,Kano,Comfort,2022-11-05,4.5
+3057,Chiamaka Lawal,Ibadan,Economy,2024-09-07,4.28
+3058,Yetunde Okonkwo,Lagos,Comfort,2022-12-21,4.92
+3059,Musa Nnamdi,Port Harcourt,Comfort,2022-03-09,4.39
+3060,Wale Danjuma,Ibadan,Economy,2022-07-12,4.31
+3061,Nneka Abdullahi,Port Harcourt,Economy,2023-05-21,4.38
+3062,Joshua Chukwu,Ibadan,Economy,2025-03-01,4.3
+3063,Esther Akinola,Lagos,Economy,2023-07-25,4.8
+3064,Ife Danjuma,Abuja,Bike,2022-04-21,4.12
+3065,Jide Ibrahim,Abuja,Bike,2022-06-10,4.66
+3066,Kola Okonkwo,Abuja,Economy,2024-03-29,4.94
+3067,Yetunde Akinola,Ibadan,Comfort,2022-03-01,4.73
+3068,Femi Adebayo,Lagos,Economy,2022-05-23,4.32
+3069,Maryam Okonkwo,Port Harcourt,XL,2024-04-07,4.31
+3070,Gbenga Musa,Kano,Economy,2021-01-28,4.19
+3071,Tolu Lawal,Abuja,Economy,2025-05-21,4.39
+3072,Amara Okonkwo,Lagos,Comfort,2025-03-12,4.37
+3073,Gbenga Akinola,Lagos,Economy,2022-12-15,4.47
+3074,Tunde Balogun,Lagos,Economy,2024-11-18,4.51
+3075,Tobi Nnamdi,Lagos,XL,2022-10-26,4.6
+3076,Samuel Nwosu,Lagos,Bike,2024-05-21,4.54
+3077,Dayo Musa,Lagos,Economy,2023-03-17,4.49
+3078,Uche Adeyemi,Abuja,XL,2025-05-04,4.6
+3079,Grace Adeyemi,Lagos,Economy,2025-06-03,4.57
+3080,Kelechi Danjuma,Port Harcourt,Bike,2025-04-26,4.1

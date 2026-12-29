@@ -1,0 +1,301 @@
+﻿rider_id,rider_name,gender,city,signup_date
+7001,Obi Bello,Male,Ibadan,2024-05-23
+7002,Kemi Musa,Female,Kano,2025-03-15
+7003,Tobi Okafor,Male,Port Harcourt,2025-06-20
+7004,Joshua Ogunleye,Male,Port Harcourt,2024-12-27
+7005,Chidi Adebayo,Male,Lagos,2024-09-19
+7006,Gbenga Olawale,Male,Lagos,2025-08-03
+7007,Segun Eze,Male,Lagos,2025-04-05
+7008,Ife Danjuma,Female,Lagos,2023-02-13
+7009,Chiamaka Bello,Female,Lagos,2025-02-27
+7010,Aisha Nnamdi,Female,Port Harcourt,2024-05-12
+7011,Yusuf Ogunleye,Male,Abuja,2024-11-24
+7012,Lola Bello,Female,Lagos,2024-05-20
+7013,Segun Olawale,Male,,2025-03-13
+7014,Kola Ibrahim,Male,Port Harcourt,2025-05-24
+7015,Chiamaka Adebayo,Female,Port Harcourt,2024-12-22
+7016,Ife Chukwu,Female,Kano,2025-05-22
+7017,Lola Nnamdi,Female,Abuja,2025-01-02
+7018,David Okonkwo,Male,Lagos,2024-03-13
+7019,Funmi Okonkwo,Female,Lagos,2025-07-02
+7020,Kelechi Akinola,Male,Lagos,2023-01-04
+7021,Nneka Adeyemi,Female,Ibadan,2023-06-25
+7022,Rita Okafor,Female,Kano,2024-06-01
+7023,Sade Musa,Female,Lagos,2024-01-19
+7024,Obi Ibrahim,Male,Kano,2024-07-21
+7025,Mercy Eze,Female,Lagos,2025-01-03
+7026,Chiamaka Okafor,Female,Abuja,2025-04-09
+7027,Gbenga Adeyemi,Male,Port Harcourt,2024-04-26
+7028,Joshua Okonkwo,Male,Abuja,2024-12-16
+7029,Femi Okonkwo,Male,Lagos,2025-03-11
+7030,Joshua Okoro,Male,Abuja,2023-01-11
+7031,Musa Ogunleye,Male,Lagos,2024-05-01
+7032,Mercy Abdullahi,Female,Kano,2023-08-05
+7033,Bisi Akinola,Female,Abuja,2023-06-10
+7034,Blessing Okonkwo,Female,Abuja,2024-08-30
+7035,Femi Ogunleye,Male,Abuja,2023-01-12
+7036,Esther Balogun,Female,Kano,2024-12-18
+7037,Musa Chukwu,Male,Lagos,2023-05-05
+7038,Ayo Eze,Male,Abuja,2023-06-24
+7039,Ngozi Musa,Female,Lagos,2024-01-01
+7040,Victor Musa,Male,Port Harcourt,2023-06-23
+7041,Ayo Olawale,Male,Lagos,2025-08-19
+7042,Jide Bello,Male,Kano,2024-06-05
+7043,Sade Akinola,Female,Kano,2025-01-18
+7044,Tolu Salami,Female,Ibadan,2024-08-07
+7045,Uche Ogunleye,Male,Abuja,2024-02-22
+7046,Wale Lawal,Male,Lagos,2023-03-17
+7047,Joshua Okoro,Male,Port Harcourt,2024-01-28
+7048,Chidi Ibrahim,Male,Lagos,2023-12-25
+7049,Chiamaka Salami,Female,Ibadan,2024-08-14
+7050,Segun Eze,Male,Lagos,2023-07-20
+7051,Zainab Eze,Female,Abuja,2023-08-17
+7052,Tobi Musa,Male,Lagos,2025-04-23
+7053,Ibrahim Abdullahi,Male,Port Harcourt,2023-01-20
+7054,Lola Eze,Female,Kano,2024-12-11
+7055,Uche Olawale,Male,Ibadan,2024-09-11
+7056,Ayo Abdullahi,Male,Lagos,2023-10-12
+7057,Yusuf Nnamdi,Male,Abuja,2023-07-18
+7058,Aisha Ogunleye,Female,Abuja,2024-09-13
+7059,Emeka Balogun,Male,Kano,2024-02-25
+7060,Nneka Ibrahim,Female,Lagos,2024-07-08
+7061,Tolu Musa,Female,Abuja,2024-05-05
+7062,Uche Okonkwo,Male,Ibadan,2025-05-02
+7063,Chidi Adeyemi,Male,Abuja,2023-08-29
+7064,Tolu Adeyemi,Female,Lagos,2023-07-06
+7065,Uche Chukwu,Male,Lagos,2025-09-05
+7066,Segun Adebayo,Male,Abuja,2023-05-29
+7067,Yusuf Salami,Male,,2024-05-04
+7068,Tolu Salami,Female,Lagos,2023-03-16
+7069,Kemi Danjuma,Female,Lagos,2024-02-19
+7070,Funmi Nwosu,Female,Kano,2024-06-14
+7071,Dayo Nnamdi,Male,Abuja,2024-12-13
+7072,Amara Nnamdi,Female,Kano,2023-11-03
+7073,Victor Abdullahi,Male,Kano,2025-01-28
+7074,Esther Ibrahim,Female,Port Harcourt,2024-11-09
+7075,Chidi Eze,Male,Abuja,2023-06-29
+7076,Wale Olawale,Male,Abuja,2025-05-04
+7077,Chidi Okonkwo,Male,Lagos,2025-05-07
+7078,Kemi Akinola,Female,Ibadan,2023-04-08
+7079,Mercy Akinola,Female,Abuja,2023-02-03
+7080,Ayo Ibrahim,Male,Port Harcourt,2023-02-12
+7081,Yetunde Eze,Female,Abuja,2024-10-22
+7082,Ade Adeyemi,Male,Lagos,2025-06-08
+7083,Sade Lawal,Female,Lagos,2024-11-10
+7084,Ngozi Eze,Female,Ibadan,2024-05-07
+7085,Esther Abdullahi,Female,Lagos,2024-12-31
+7086,Ayo Adebayo,Male,Port Harcourt,2025-02-06
+7087,Ife Okonkwo,Female,Kano,2023-09-17
+7088,Wale Danjuma,Male,Lagos,2024-08-08
+7089,Dayo Olawale,Male,Lagos,2024-04-19
+7090,Musa Adeyemi,Male,Lagos,2023-02-23
+7091,Kemi Okafor,Female,Lagos,2023-09-07
+7092,Ngozi Danjuma,Female,Abuja,2023-02-27
+7093,Peace Okoro,Female,Lagos,2025-09-19
+7094,Joshua Ibrahim,Male,Ibadan,2023-08-08
+7095,Jide Musa,Male,Port Harcourt,2024-11-09
+7096,Ibrahim Nwosu,Male,Lagos,2025-01-29
+7097,Kemi Danjuma,Female,Port Harcourt,2025-09-09
+7098,Rita Chukwu,Female,Lagos,2025-08-23
+7099,Sade Danjuma,Female,Abuja,2025-02-15
+7100,Nneka Adeyemi,Female,Ibadan,2023-07-19
+7101,Aisha Okoro,Female,Port Harcourt,2024-06-14
+7102,Kelechi Okonkwo,Male,Ibadan,2025-09-09
+7103,Funmi Adebayo,Female,Abuja,2024-08-20
+7104,Yetunde Adeyemi,Female,Lagos,2023-03-03
+7105,Uche Abdullahi,Male,Lagos,2023-08-05
+7106,Amara Okonkwo,Female,Abuja,2023-05-09
+7107,Victor Balogun,Male,Kano,2023-10-04
+7108,Ayo Salami,Male,Lagos,2025-01-22
+7109,Ade Chukwu,Male,Port Harcourt,2025-01-20
+7110,Dayo Salami,Male,Lagos,2023-04-05
+7111,Abigail Danjuma,Female,Port Harcourt,2025-09-28
+7112,Tobi Adeyemi,Male,Kano,2024-05-21
+7113,Uche Akinola,Male,Port Harcourt,2023-09-08
+7114,Blessing Abdullahi,Female,Lagos,2024-04-09
+7115,Mercy Eze,Female,Ibadan,2025-08-19
+7116,Emeka Balogun,Male,Lagos,2025-07-26
+7117,Funmi Danjuma,Female,Ibadan,2025-03-28
+7118,Lola Ogunleye,Female,Lagos,2025-06-07
+7119,Gbenga Okoro,Male,Lagos,2023-05-02
+7120,Obi Adebayo,Male,Lagos,2025-09-03
+7121,Gbenga Ogunleye,Male,,2024-05-05
+7122,Zainab Salami,Female,Ibadan,2023-01-18
+7123,Sade Nwosu,Female,Kano,2023-11-09
+7124,Rita Salami,Female,Lagos,2025-04-21
+7125,Yusuf Nnamdi,Male,Lagos,2024-02-27
+7126,Bisi Chukwu,Female,Lagos,2024-08-04
+7127,Ayo Chukwu,Male,Lagos,2023-01-01
+7128,David Salami,Male,Lagos,2024-04-10
+7129,Femi Akinola,Male,Abuja,2023-07-10
+7130,Blessing Okoro,Female,Abuja,2024-03-30
+7131,Maryam Bello,Female,Lagos,2024-07-29
+7132,Tobi Salami,Male,Lagos,2025-01-07
+7133,Gbenga Eze,Male,Lagos,2023-03-09
+7134,Fatima Lawal,Female,Ibadan,2025-02-27
+7135,Hauwa Adeyemi,Female,Port Harcourt,2023-01-12
+7136,Jide Balogun,Male,Lagos,2025-06-13
+7137,Emeka Balogun,Male,Lagos,2024-10-24
+7138,Mercy Lawal,Female,Lagos,2023-09-26
+7139,Wale Ogunleye,Male,Lagos,2023-02-01
+7140,Ibrahim Akinola,Male,Abuja,2025-02-08
+7141,Peace Chukwu,Female,Lagos,2025-01-05
+7142,Fatima Balogun,Female,Lagos,2024-10-23
+7143,Aisha Okoro,Female,Lagos,2024-10-10
+7144,Zainab Nwosu,Female,Abuja,2025-05-01
+7145,Abigail Salami,Female,Kano,2024-06-27
+7146,Mercy Okoro,Female,Port Harcourt,2023-10-30
+7147,Ayo Adebayo,Male,Ibadan,2024-04-11
+7148,Sade Akinola,Female,Lagos,2025-05-30
+7149,Kelechi Lawal,Male,Abuja,2024-07-25
+7150,Chiamaka Balogun,Female,Abuja,2023-10-16
+7151,Wale Nnamdi,Male,Abuja,2025-03-01
+7152,Femi Nwosu,Male,Ibadan,2023-08-24
+7153,Ade Lawal,Male,Lagos,2023-05-03
+7154,Tolu Adeyemi,Female,Kano,2023-05-07
+7155,Grace Nwosu,Female,Kano,2024-06-19
+7156,Yetunde Abdullahi,Female,Lagos,2025-09-23
+7157,Aisha Musa,Female,Abuja,2023-02-25
+7158,Ade Danjuma,Male,Kano,2024-08-17
+7159,Obi Olawale,Male,Lagos,2024-03-12
+7160,Sade Okafor,Female,Ibadan,2025-07-11
+7161,Lola Okafor,Female,Ibadan,2023-05-19
+7162,Chidi Musa,Male,Lagos,2024-11-14
+7163,Mercy Salami,Female,Kano,2023-01-08
+7164,Amara Okonkwo,Female,Port Harcourt,2023-02-05
+7165,Ade Ibrahim,Male,Ibadan,2025-08-07
+7166,Ade Balogun,Male,Abuja,2025-07-12
+7167,Ayo Ibrahim,Male,Kano,2025-03-07
+7168,Musa Danjuma,Male,Port Harcourt,2025-08-26
+7169,Uche Olawale,Male,Kano,2023-10-07
+7170,Kola Danjuma,Male,Ibadan,2023-07-23
+7171,Esther Eze,Female,Lagos,2023-12-15
+7172,Tobi Bello,Male,Lagos,2023-08-23
+7173,Femi Okonkwo,Male,Ibadan,2024-11-16
+7174,Emeka Balogun,Male,Lagos,2024-03-29
+7175,Esther Nwosu,Female,Abuja,2023-07-10
+7176,Funmi Nnamdi,Female,Lagos,2023-12-05
+7177,Obi Chukwu,Male,Lagos,2024-09-08
+7178,Ngozi Okonkwo,Female,Port Harcourt,2023-03-19
+7179,Tobi Salami,Male,Abuja,2025-08-10
+7180,Femi Danjuma,Male,Ibadan,2024-06-11
+7181,Yusuf Eze,Male,Lagos,2025-05-10
+7182,Obi Olawale,Male,Lagos,2024-02-19
+7183,Victor Abdullahi,Male,Ibadan,2024-01-13
+7184,Kola Okoro,Male,Abuja,2023-09-10
+7185,Bisi Akinola,Female,Ibadan,2025-08-08
+7186,Blessing Olawale,Female,Lagos,2023-11-09
+7187,Gbenga Danjuma,Male,Lagos,2025-07-21
+7188,Joshua Chukwu,Male,Port Harcourt,2023-03-26
+7189,Jide Okoro,Male,Lagos,2023-06-25
+7190,Joshua Akinola,Male,Kano,2023-01-27
+7191,Femi Okoro,Male,Lagos,2025-02-05
+7192,Rita Akinola,Female,Ibadan,2023-12-31
+7193,Ibrahim Olawale,Male,Port Harcourt,2024-03-12
+7194,Obi Balogun,Male,Kano,2023-12-28
+7195,Ife Olawale,Female,Lagos,2024-10-05
+7196,Ibrahim Salami,Male,Port Harcourt,2023-07-16
+7197,Ayo Lawal,Male,Lagos,2024-02-24
+7198,Obi Eze,Male,Kano,2025-08-23
+7199,Grace Okoro,Female,Kano,2023-03-04
+7200,Jide Okoro,Male,Lagos,2024-11-23
+7201,Musa Chukwu,Male,Kano,2023-12-08
+7202,Grace Danjuma,Female,,2023-10-14
+7203,Funmi Olawale,Female,Lagos,2025-08-20
+7204,Tolu Ogunleye,Female,Ibadan,2025-01-24
+7205,Joshua Musa,Male,Ibadan,2025-05-27
+7206,Victor Okafor,Male,Kano,2025-08-02
+7207,Femi Ibrahim,Male,Abuja,2025-02-12
+7208,Tunde Nnamdi,Male,Kano,2025-08-15
+7209,Musa Nwosu,Male,Lagos,2024-10-21
+7210,Mercy Lawal,Female,Lagos,2024-09-04
+7211,Ade Ibrahim,Male,Kano,2025-01-13
+7212,Grace Okonkwo,Female,Lagos,2024-06-29
+7213,Rita Lawal,Female,Ibadan,2024-03-24
+7214,Kemi Akinola,Female,Lagos,2023-08-11
+7215,Daniel Ibrahim,Male,Abuja,2024-05-09
+7216,Ayo Olawale,Male,Ibadan,2023-10-30
+7217,Mercy Nnamdi,Female,Lagos,2025-04-05
+7218,Peace Okonkwo,Female,Port Harcourt,2024-11-09
+7219,Funmi Adebayo,Female,Lagos,2025-04-24
+7220,Maryam Nwosu,Female,Lagos,2024-06-28
+7221,Peace Ibrahim,Female,Abuja,2023-07-03
+7222,Amara Okafor,Female,Kano,2023-08-31
+7223,Yetunde Danjuma,Female,Port Harcourt,2023-05-29
+7224,Tobi Chukwu,Male,Ibadan,2024-11-20
+7225,Kola Nnamdi,Male,Abuja,2023-08-05
+7226,Jide Abdullahi,Male,Kano,2025-03-10
+7227,Ayo Olawale,Male,Kano,2024-09-04
+7228,Hauwa Nwosu,Female,Lagos,2024-11-04
+7229,Samuel Okoro,Male,Port Harcourt,2023-03-23
+7230,Zainab Okonkwo,Female,Abuja,2023-10-28
+7231,Chiamaka Adeyemi,Female,Abuja,2024-10-13
+7232,Femi Adebayo,Male,Lagos,2024-12-07
+7233,Sade Akinola,Female,Ibadan,2024-03-06
+7234,Chiamaka Balogun,Female,Lagos,2025-09-29
+7235,Yusuf Musa,Male,Lagos,2025-06-25
+7236,Uche Eze,Male,Port Harcourt,2025-03-05
+7237,Samuel Okafor,Male,Abuja,2023-06-03
+7238,Bisi Danjuma,Female,Kano,2023-12-11
+7239,Kola Olawale,Male,Lagos,2024-11-07
+7240,Tobi Okafor,Male,Lagos,2024-01-23
+7241,Ade Adeyemi,Male,Lagos,2023-12-05
+7242,Sade Abdullahi,Female,Abuja,2025-02-26
+7243,Victor Nnamdi,Male,Kano,2024-04-08
+7244,Segun Lawal,Male,Abuja,2024-08-26
+7245,Fatima Olawale,Female,Abuja,2023-09-19
+7246,Amara Danjuma,Female,Kano,2025-06-09
+7247,Segun Musa,Male,Lagos,2024-09-06
+7248,Jide Danjuma,Male,Ibadan,2024-02-10
+7249,Emeka Okoro,Male,Lagos,2024-08-15
+7250,Yusuf Nwosu,Male,Ibadan,2025-03-19
+7251,Ayo Adebayo,Male,Lagos,2024-11-08
+7252,Maryam Lawal,Female,Lagos,2024-05-28
+7253,Tobi Danjuma,Male,Lagos,2025-03-04
+7254,Ngozi Okonkwo,Female,Lagos,2025-06-14
+7255,Yetunde Abdullahi,Female,Lagos,2024-09-07
+7256,Emeka Olawale,Male,,2025-07-05
+7257,Zainab Adeyemi,Female,Abuja,2025-04-19
+7258,Hauwa Musa,Female,Abuja,2025-07-18
+7259,Bisi Ogunleye,Female,Ibadan,2025-02-02
+7260,Jide Bello,Male,Lagos,2025-01-03
+7261,Joshua Musa,Male,Abuja,2025-07-21
+7262,Mercy Adebayo,Female,Kano,2023-12-11
+7263,Mercy Ibrahim,Female,Abuja,2024-07-24
+7264,Wale Lawal,Male,Lagos,2023-06-05
+7265,Grace Ogunleye,Female,Ibadan,2025-01-18
+7266,Samuel Bello,Male,Kano,2024-07-01
+7267,Ife Ibrahim,Female,Ibadan,2024-03-08
+7268,Segun Okoro,Male,Lagos,2025-06-15
+7269,Nneka Bello,Female,Port Harcourt,2023-07-26
+7270,Zainab Musa,Female,Abuja,2023-05-10
+7271,Daniel Abdullahi,Male,Abuja,2023-12-19
+7272,Samuel Adebayo,Male,Kano,2024-07-25
+7273,Kola Abdullahi,Male,Lagos,2025-09-27
+7274,Rita Okafor,Female,Lagos,2024-12-14
+7275,David Lawal,Male,Ibadan,2025-02-21
+7276,Kemi Adeyemi,Female,Kano,2024-05-17
+7277,Ngozi Salami,Female,Abuja,2025-08-27
+7278,Dayo Akinola,Male,Lagos,2025-07-04
+7279,Daniel Salami,Male,Lagos,2025-07-15
+7280,Yusuf Eze,Male,Lagos,2023-01-09
+7281,Zainab Nnamdi,Female,Kano,2025-09-05
+7282,Sade Nwosu,Female,Abuja,2023-07-15
+7283,Yusuf Balogun,Male,Abuja,2025-06-01
+7284,Bisi Eze,Female,Lagos,2023-07-01
+7285,Funmi Ibrahim,Female,Port Harcourt,2024-03-18
+7286,Lola Adeyemi,Female,Lagos,2023-12-28
+7287,Peace Adeyemi,Female,Abuja,2023-11-15
+7288,Hauwa Olawale,Female,Abuja,2023-10-01
+7289,Peace Lawal,Female,Kano,2023-07-17
+7290,Chidi Akinola,Male,Abuja,2024-11-10
+7291,Ngozi Okoro,Female,Port Harcourt,2023-09-30
+7292,Musa Adebayo,Male,Abuja,2024-05-06
+7293,Chiamaka Bello,Female,Abuja,2024-06-03
+7294,Bisi Akinola,Female,Ibadan,2023-12-18
+7295,Victor Bello,Male,Abuja,2023-07-07
+7296,Grace Musa,Female,Port Harcourt,2024-01-04
+7297,Kemi Danjuma,Female,Ibadan,2024-05-21
+7298,Bisi Nnamdi,Female,Lagos,2024-09-05
+7299,Musa Eze,Male,Lagos,2025-01-19
+7300,Esther Olawale,Female,Abuja,2025-08-06
